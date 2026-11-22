@@ -5,10 +5,10 @@ name: Update episode data
 
 on:
   schedule:
-    # Thursdays at 1pm in California. GitHub keeps time in UTC and ignores daylight saving, so there are two entries:
-    # 20:00 UTC is 1pm in summer and 21:00 UTC is 1pm in winter. Whichever runs second finds nothing to do.
-    - cron: '0 20 * * 4'
-    - cron: '0 21 * * 4'
+    # Saturdays at 12am (midnight as Friday ends) in California. GitHub keeps time in UTC and ignores daylight saving, so there are two entries:
+    # 07:00 UTC is 12am in summer and 08:00 UTC is 12am in winter. Whichever runs second finds nothing to do.
+    - cron: '0 7 * * 6'
+    - cron: '0 8 * * 6'
   workflow_dispatch:
 
 permissions:
