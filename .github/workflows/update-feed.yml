@@ -5,10 +5,9 @@ name: Update episode data
 
 on:
   schedule:
-    # Saturdays at 12am (midnight as Friday ends) in California. GitHub keeps time in UTC and ignores daylight saving, so there are two entries:
-    # 07:00 UTC is 12am in summer and 08:00 UTC is 12am in winter. Whichever runs second finds nothing to do.
-    - cron: '0 7 * * 6'
-    - cron: '0 8 * * 6'
+    # Mondays at 12am (midnight as Sunday ends) in California. The timezone adjusts for daylight saving.
+    - cron: '0 0 * * 1'
+      timezone: 'America/Los_Angeles'
   workflow_dispatch:
 
 permissions:
